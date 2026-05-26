@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FreshMart - Grocery Delivery</title>
+
+  <link rel="stylesheet" href="style.css"/>
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="logo">FreshMart</div>
+
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#products">Products</a>
+      <a href="#offers">Offers</a>
+      <a href="#contact">Contact</a>
+      <a href="billing.html">Billing</a>
+    </nav>
+
+    <div class="header-right">
+      <button id="themeToggle">
+        <i class="fa-solid fa-moon"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- VISIT COUNTER -->
+  <section class="visit-counter">
+    <h3> Website Opened: <span id="visitCount">0</span> Times</h3>
+  </section>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h1>Fresh Groceries Delivered to Your Doorstep</h1>
+      <p>
+        Healthy, fresh, and affordable groceries delivered quickly.
+      </p>
+
+      <div class="search-box">
+        <input type="text" placeholder="Search groceries..." />
+        <button>Search</button>
+      </div>
+
+      <a href="#products" class="shop-btn">Shop Now</a>
+    </div>
+  </section>
+
+  <!-- FEATURED CATEGORIES -->
+  <section class="categories">
+    <h2>Featured Categories</h2>
+
+    <div class="category-grid">
+      <div class="card">
+        <img src="Images\Img 1.jpg" alt="Fruits"/>
+        <h3>Fruits</h3>
+      </div>
+
+      <div class="card">
+        <img src="Images\Img 2.jpg" alt="Vegetables"/>
+        <h3>Vegetables</h3>
+      </div>
+
+      <div class="card">
+        <img src="Images\Img 3.jpg"/>
+        <h3>Dairy</h3>
+      </div>
+
+      <div class="card">
+        <img src="Images\Img 4.jpg" alt="Snacks"/>
+        <h3>Snacks</h3>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="about-text">
+      <h2>About FreshMart</h2>
+
+      <p>
+        FreshMart is an online grocery delivery platform focused on
+        providing fresh, healthy, and affordable groceries.
+      </p>
+
+      <p>
+        Our mission is to deliver quality groceries quickly while ensuring
+        customer satisfaction and freshness in every order.
+      </p>
+
+      <div class="highlights">
+        <div>
+          <i class="fa-solid fa-truck-fast"></i>
+          <span>Fast Delivery</span>
+        </div>
+
+        <div>
+          <i class="fa-solid fa-leaf"></i>
+          <span>Fresh Products</span>
+        </div>
+
+        <div>
+          <i class="fa-solid fa-star"></i>
+          <span>Top Rated Service</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <h2>Our Services</h2>
+
+    <div class="service-grid">
+
+      <div class="service-card">
+        <i class="fa-solid fa-bolt"></i>
+        <h3>Same-Day Delivery</h3>
+      </div>
+
+      <div class="service-card">
+        <i class="fa-solid fa-carrot"></i>
+        <h3>Fresh Fruits & Vegetables</h3>
+      </div>
+
+      <div class="service-card">
+        <i class="fa-solid fa-cheese"></i>
+        <h3>Dairy & Bakery</h3>
+      </div>
+
+      <div class="service-card">
+        <i class="fa-solid fa-credit-card"></i>
+        <h3>Online Payment & COD</h3>
+      </div>
+
+      <div class="service-card">
+        <i class="fa-solid fa-headset"></i>
+        <h3>24/7 Customer Support</h3>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section class="products" id="products">
+    <h2>Shopping Products</h2>
+
+    <div class="product-grid" id="productGrid">
+
+      <!-- 20 PRODUCTS -->
+
+      <div class="product-card">
+        <img src="Images\Apples.jpg" alt="Apple">
+        <h3>Apples</h3>
+        <p>₹120</p>
+        <button onclick="addToCart('Apples',120)">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="Images\Bananas.jpg" alt="Banana">
+        <h3>Bananas</h3>
+        <p>₹60</p>
+        <button onclick="addToCart('Bananas',60)">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="Images\Tomatoes.jpg">
+        <h3>Tomatoes</h3>
+        <p>₹45</p>
+        <button onclick="addToCart('Tomatoes',45)">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="Images\Milk.jpg" alt="Milk">
+        <h3>Milk</h3>
+        <p>₹55</p>
+        <button onclick="addToCart('Milk',55)">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="Images\Bread.jpg" alt="Bread">
+        <h3>Bread</h3>
+        <p>₹40</p>
+        <button onclick="addToCart('Bread',40)">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="Images\Eggs.jpg" alt="Eggs">
+        <h3>Eggs</h3>
+        <p>₹90</p>
+        <button onclick="addToCart('Eggs',90)">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="Images\Oranges.jpg" alt="Orange">
+        <h3>Oranges</h3>
+        <p>₹100</p>
+        <button onclick="addToCart('Oranges',100)">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="Images\Rice.jpg" alt="Rice">
+        <h3>Rice</h3>
+        <p>₹250</p>
+        <button onclick="addToCart('Rice',250)">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="Images\Sugar.jpg" alt="Sugar">
+        <h3>Sugar</h3>
+        <p>₹70</p>
+        <button onclick="addToCart('Sugar',70)">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="Images\Carrot.jpg" alt="Carrot">
+        <h3>Carrot</h3>
+        <p>₹50</p>
+        <button onclick="addToCart('Carrot',50)">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="Images\Juice.jpg" alt="Juice">
+        <h3>Juice</h3>
+        <p>₹80</p>
+        <button onclick="addToCart('Juice',80)">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="Images\Cookies.jpg" alt="Cookies">
+        <h3>Cookies</h3>
+        <p>₹120</p>
+        <button onclick="addToCart('Cookies',120)">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="Images\Coffee.jpg" alt="Coffee">
+        <h3>Coffee</h3>
+        <p>₹180</p>
+        <button onclick="addToCart('Coffee',180)">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="Images\Tea.jpg" alt="Tea">
+        <h3>Tea</h3>
+        <p>₹130</p>
+        <button onclick="addToCart('Tea',130)">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="Images\Soap.jpg" alt="Soap">
+        <h3>Soap</h3>
+        <p>₹35</p>
+        <button onclick="addToCart('Soap',35)">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="Images\Shampoo.jpg" alt="Shampoo">
+        <h3>Shampoo</h3>
+        <p>₹220</p>
+        <button onclick="addToCart('Shampoo',220)">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="Images\Chips.jpg" alt="Chips">
+        <h3>Chips</h3>
+        <p>₹40</p>
+        <button onclick="addToCart('Chips',40)">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="Images\Butter.jpg" alt="Butter">
+        <h3>Butter</h3>
+        <p>₹150</p>
+        <button onclick="addToCart('Butter',150)">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="Images\Cheese.jpg" alt="Cheese">
+        <h3>Cheese</h3>
+        <p>₹260</p>
+        <button onclick="addToCart('Cheese',260)">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="Images\Organic Pack.jpg" alt="Organic Food">
+        <h3>Organic Pack</h3>
+        <p>₹500</p>
+        <button onclick="addToCart('Organic Pack',500)">Add to Cart</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- AI RECOMMENDATIONS -->
+  <section class="recommendation">
+    <h2>AI-Based Recommendations</h2>
+
+    <div class="recommend-box">
+      <p>
+        Recommended for you: Organic Vegetables, Fresh Juice, and Dairy Combo.
+      </p>
+    </div>
+  </section>
+
+  <!-- OFFERS -->
+  <section class="offers" id="offers">
+    <h2>Discount Offers & Coupons</h2>
+
+    <div class="offer-grid">
+
+      <div>
+        <h3> 20% OFF </h3>
+        <p> Use Code: FRESH20 </p>
+      </div>
+
+      <div>
+        <h3> Free Delivery </h3>
+        <p> On orders above ₹999 </p>
+      </div>
+
+      <div>
+        <h3> Buy 1 Get 1 </h3>
+        <p> Selected bakery items </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="reviews">
+    <h2>Customer Reviews</h2>
+
+    <div class="review-grid">
+
+      <div class="review-card">
+        <h3>⭐⭐⭐⭐⭐</h3>
+        <p>Fresh products and quick delivery!</p>
+      </div>
+
+      <div class="review-card">
+        <h3>⭐⭐⭐⭐⭐</h3>
+        <p>Very affordable and high quality groceries.</p>
+      </div>
+
+      <div class="review-card">
+        <h3>⭐⭐⭐⭐⭐</h3>
+        <p>Best grocery delivery service.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <h2>Contact Us</h2>
+
+    <div class="contact-container">
+
+      <form>
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <textarea placeholder="Your Message"></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+
+      <div class="contact-info">
+        <p><i class="fa-solid fa-envelope"></i> freshmart@gmail.com</p>
+        <p><i class="fa-solid fa-phone"></i> +91 9876543210</p>
+        <p><i class="fa-solid fa-location-dot"></i> Chennai, India</p>
+
+        <div class="social-icons">
+          <i class="fa-brands fa-facebook"></i>
+          <i class="fa-brands fa-instagram"></i>
+          <i class="fa-brands fa-twitter"></i>
+          <i class="fa-brands fa-linkedin"></i>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-links">
+      <a href="#">Home</a>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms & Conditions</a>
+    </div>
+
+    <div class="newsletter">
+      <input type="email" placeholder="Subscribe Newsletter"/>
+      <button>Subscribe</button>
+    </div>
+
+    <p>© 2026 FreshMart. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
